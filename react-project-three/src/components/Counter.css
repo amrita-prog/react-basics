@@ -1,0 +1,43 @@
+.counter-container {
+  width: 300px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.counter-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+#counter-value {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  font-weight: 500;
+  color: #333;
+}
+
+#btn {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#btn:hover {
+  background: #574fd6;
+  transform: scale(1.05);
+}
+
+#btn:active {
+  transform: scale(0.95);
+}
